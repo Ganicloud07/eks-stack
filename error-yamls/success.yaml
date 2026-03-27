@@ -23,7 +23,7 @@ spec:
               topologyKey: kubernetes.io/hostname
       containers:
       - name: website
-        image: veeranarni/website:latest
+        image: gani07/restaurant-app
         ports:
         - containerPort: 80
 
